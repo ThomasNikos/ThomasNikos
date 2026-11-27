@@ -51,7 +51,7 @@ A collaborative **Jupyter Notebook** project for my university course on search 
 
 ## 📫 Connect With Me
 - 🌐 [Portfolio Website](https://thomasnikos.github.io/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/nikos-thomas-5687b5263)
+- 💼 [LinkedIn](https://www.linkedin.com/in/thomasnikos)
 - 📧 thomasnikos1@gmail.com
 
 ---
